@@ -16,7 +16,7 @@ Most of that work lives in company and client repositories, so those apps are li
 | App | What it does | My role | Links |
 |---|---|---|---|
 | Fit by LevelUP | Flutter fitness app with 20,000+ downloads, 5,000 active users and $1,000+/month in subscription revenue. | Lead mobile engineer | [App Store](https://apps.apple.com/us/app/fit-by-levelup/id1588231248) · [Google Play](https://play.google.com/store/apps/details?id=com.fitbylevelup.app) |
-| Reserve | Two-sided Flutter booking marketplace for business owners and customers | Lead mobile engineer | [App Store](https://apps.apple.com/(https://play.google.com/store/apps/details?id=com.appdelegate.reserve&hl=en)) · [Google Play](https://play.google.com/store/apps/details?id=com.appdelegate.reserve&hl=en) |
+| Reserve | Two-sided Flutter booking marketplace for business owners and customers | Lead mobile engineer | [App Store](https://apps.apple.com/us/app/reserve-your-city-your-plan/id6748366851) · [Google Play](https://play.google.com/store/apps/details?id=com.appdelegate.reserve&hl=en) |
 | Stablenotes | Non-custodial crypto wallet with a printed Recovery Note for owner-controlled offline backup | Lead mobile engineer | App Store (coming soon) · [Google Play](https://play.google.com/store/apps/details?id=org.stablenotes&hl=en) |
 
 #### Projects
