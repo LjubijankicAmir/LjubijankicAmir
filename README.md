@@ -1,6 +1,6 @@
 ### Hi, I'm Amir 👋
 
-Cross-platform mobile developer based in Sarajevo, Bosnia and Herzegovina. I've built and shipped apps for iOS and Android from scratch, from the first commit to the store release, both with Flutter and ReactNative.
+Software engineer based in Sarajevo, Bosnia and Herzegovina. I've built and shipped apps for iOS and Android from scratch, from the first commit to the store release, both with Flutter and ReactNative.
 
 Most of that work lives in company and client repositories, so those apps are listed below with store links. The repositories further down are my own.
 
